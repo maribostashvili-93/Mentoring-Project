@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Reservation Form</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!--header-->
+    <header>
+      <div class="logo">FUTURE TECH</div>
+
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shedule">Schedule</a></li>
+          <li><a href="#register">Register</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="register" class="register">
+        <h2>Travel Reservation Form</h2>
+
+        <form action="#" method="post" aria-label="Travel Reservation">
+          <!-- Personal Information -->
+          <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="fullName">Full Name:</label>
+            <input type="text" id="fullName" name="fullName" required />
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="phone">Phone:</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+995-555-00-00"
+              required
+            />
+          </fieldset>
+
+          <!-- Travel Information -->
+          <fieldset class="travel-details">
+            <legend>Travel Information</legend>
+
+            <label for="package">Select a package:</label>
+            <select id="package" name="package" required>
+              <option value="package1">Package 1</option>
+              <option value="package2">Package 2</option>
+              <option value="package3">Package 3</option>
+            </select>
+
+            <label for="destination">Destination:</label>
+            <input type="text" id="destination" name="destination" required />
+          </fieldset>
+
+          <!-- Dates -->
+          <fieldset class="dates">
+            <label for="arrival">Arrival Date:</label>
+            <input type="date" id="arrival" name="arrival" required />
+
+            <label for="departure">Departure Date:</label>
+            <input type="date" id="departure" name="departure" required />
+          </fieldset>
+
+          <!-- Number of People -->
+          <fieldset class="Peoplenumber">
+            <legend>Number of People:</legend>
+            <input
+              type="number"
+              id="people"
+              name="people"
+              min="1"
+              step="1"
+              required
+            />
+          </fieldset>
+
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 Future Tech Conference. All rights reserved</p>
+      <div class="footer-links">
+        <p>
+          <a href="#" aria-label="Visit our Facebook">Visit our Facebook</a>
+          <a href="#" aria-label="Visit our Youtube">Visit our Youtube</a>
+          <a href="#" aria-label="Visit our Instagram">Visit our Instagram</a>
+        </p>
+      </div>
+
+      <a href="index.html" class="cta-button">Future Tech Conference</a>
+      <a href="apply.html" class="cta-button"> Join Our Fest As a Developer </a>
+    </footer>
+  </body>
+</html>

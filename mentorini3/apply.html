@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!--header მთავარი-->
+    <header>
+      <div class="logo">FUTURE TECH</div>
+
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shedule">Schedule</a></li>
+          <li><a href="#register">Register</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="register" class="register">
+        <h2>Job Application Form</h2>
+        <form
+          action="#"
+          method="post"
+          enctype="multipart/form-data"
+          aria-label="Job Application"
+        >
+          <!--persona information-->
+
+          <fieldset>
+            <legend>Personal Details</legend>
+            <label for="name">Full Name</label>
+            <input
+              type="text"
+              name="name"
+              id="name"
+              placeholder="Enter Your Full Name"
+              required
+            />
+
+            <label for="email">Email</label>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Enter Your Email"
+              required
+            />
+
+            <label for="phone">Phone Number</label>
+            <input
+              type="tel"
+              name="tel"
+              id="phone"
+              placeholder="+995-555-00-00"
+              required
+            />
+          </fieldset>
+
+          <!--job details -->
+
+          <fieldset class="job-details">
+            <legend>Job Details</legend>
+            <label for="position">Position Applied For</label>
+            <select name="position" id="position">
+              <option value="Frontend-Dev">Frontend Dev</option>
+              <option value="Backend-Dev">Backend Dev</option>
+              <option value="Full-Stack-Dev">Full Stack Dev</option>
+            </select>
+
+            <p class="group-title">Experience Level</p>
+            <div class="radio-group">
+              <label class="radio-option" for="Junior-level">
+                <input
+                  type="radio"
+                  id="Junior-level"
+                  name="experienceLevel"
+                  value="Junior"
+                />
+                Junior Level
+              </label>
+
+              <label class="radio-option" for="Mid-level">
+                <input
+                  type="radio"
+                  id="Mid-level"
+                  name="experienceLevel"
+                  value="Mid-level"
+                />
+                Mid-level
+              </label>
+
+              <label class="radio-option" for="Senior">
+                <input
+                  type="radio"
+                  id="Senior"
+                  name="experienceLevel"
+                  value="Senior-level"
+                />
+                Senior-level
+              </label>
+            </div>
+          </fieldset>
+
+          <!--skills-->
+
+          <fieldset class="skills">
+            <legend>Skills</legend>
+            <div class="check-grid">
+              <input type="checkbox" id="html" name="html" />
+              <label class="check-item" for="html">HTML</label>
+
+              <input type="checkbox" id="CSS" name="CSS" />
+              <label class="check-item" for="CSS">CSS</label>
+
+              <input type="checkbox" id="js" name="js" />
+              <label class="check-item" for="js">JS</label>
+
+              <input type="checkbox" id="Python" name="Python" />
+              <label class="check-item" for="Python">Python</label>
+
+              <input type="checkbox" id="React" name="React" />
+              <label class="check-item" for="React">React</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="resume">
+            <legend>Resume Upload</legend>
+
+            <input type="file" id="myfile" name="Uploadfile" />
+          </fieldset>
+
+          <fieldset>
+            <legend>Cover Letter</legend>
+
+            <textarea
+              name="coverletter"
+              id="coverletter"
+              rows="5"
+              placeholder="Write About Yourself"
+            ></textarea>
+          </fieldset>
+          <button type="submit">Send Application</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 Future Tech Conference. All rights reserved</p>
+      <div class="footer-links">
+        <p>
+          <a href="#" aria-label="Visit our Facebook">Visit our Facebook</a>
+          <a href="#" aria-label="Visit our Youtube">Visit our Youtube</a>
+          <a href="#" aria-label="Visit our Instagram">Visit our Instagram</a>
+        </p>
+      </div>
+
+      <a href="index.html" class="cta-button"> Future Tech Conference </a>
+    </footer>
+  </body>
+</html>

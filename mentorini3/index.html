@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Future Tech 2025</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!--header მთავარი-->
+    <header>
+      <div class="logo">FUTURE TECH</div>
+
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shedule">Schedule</a></li>
+          <li><a href="#register">Register</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!--hero section-->
+      <section id="home" class="home">
+        <div class="home-inner">
+          <h1>The Future Starts Here</h1>
+          <p>
+            Welcome to Future Tech 2025 — a modern conference for innovators,
+            creators, and technology leaders shaping tomorrow.
+          </p>
+
+          <div class="stats">
+            <div class="stat">
+              <span class="stat-number" data-target="50" data-suffix="+">
+                0
+              </span>
+              <span class="stat-label"> Speakers </span>
+            </div>
+
+            <div class="stat">
+              <span class="stat-number" data-target="3"> 0 </span>
+              <span class="stat-label"> Days </span>
+            </div>
+
+            <div class="stat">
+              <span class="stat-number" data-target="300"> 0 </span>
+              <span class="stat-label"> Attendees </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--The Schedule (Tables)-->
+
+      <section id="shedule" class="schedule">
+        <div class="shedule-inner">
+          <h2>Event Schedule</h2>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">time</th>
+                <th scope="col">Topic</th>
+                <th scope="col">Speakers</th>
+                <th scope="col">hall</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Time">10:00</td>
+                <td>Opening Keynote: Future of AI</td>
+                <td>Dr. Maya Reed</td>
+                <td>Main Hall</td>
+              </tr>
+              <tr>
+                <td data-label="Time">11:30</td>
+                <td>Web Performance & Modern UX</td>
+                <td>Alex Kim</td>
+                <td>Hall B</td>
+              </tr>
+
+              <tr>
+                <td data-label="Time">14:00</td>
+                <td>Cybersecurity Trends 2025</td>
+                <td>Sophia Patel</td>
+                <td>Hall A</td>
+              </tr>
+
+              <tr>
+                <td data-label="Time">17:00</td>
+                <td>Cybersecurity Workshop 2025</td>
+                <td>Alexa Patel</td>
+                <td>Hall B</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="4">Schedule subject to change</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <!--Registration aside -->
+    <section id="register" class="register">
+      <h2>Register Now</h2>
+
+      <div class="register-layout">
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter Your Full Name"
+              required
+            />
+
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter Your Email"
+              required
+            />
+
+            <label for="Ticket">Ticket Type</label>
+            <select name="Ticket" id="Ticket">
+              <option value="standard">Standard</option>
+              <option value="vip">VIP</option>
+            </select>
+
+            <div class="checkbox-group">
+              <p>Interests</p>
+
+              <input
+                type="checkbox"
+                id="Interest-Ai"
+                name="Interests"
+                value="AI"
+              />
+              <label for="Interest-Ai">AI</label>
+
+              <input
+                type="checkbox"
+                id="Interest-Web"
+                name="Interests"
+                value="Web"
+              />
+              <label for="Interest-Web">Web Development</label>
+            </div>
+
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Any notes or questions?"
+            ></textarea>
+          </div>
+
+          <button type="submit">Sign UP</button>
+        </form>
+
+        <aside class="register-aside">
+          <h3>News</h3>
+          <ul>
+            <li>Early bird tickets available now</li>
+            <li>Workshops announced soon</li>
+            <li>New speakers added weekly</li>
+            <li>Tech Workshop announced soon</li>
+          </ul>
+
+          <h3>Sponsors</h3>
+          <ul>
+            <li>FutureWeb Agency</li>
+            <li>NextGen Labs</li>
+            <li>CloudNova</li>
+            <li>AI Labs</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!--footer-->
+
+    <footer>
+      <p>© 2025 Future Tech Conference. All rights reserved</p>
+      <div class="footer-links">
+        <p>
+          <a href="#" aria-label="Visit our Facebook">Visit our Facebook</a>
+          <a href="#" aria-label="Visit our Youtube">Visit our Youtube</a>
+          <a href="#" aria-label="Visit our Instagram">Visit our Instagram</a>
+        </p>
+      </div>
+
+      <a href="apply.html" class="cta-button"> Join Our Fest As a Developer </a>
+      <a href="travel.html" class="cta-button">
+        Submit Travel reservation form
+      </a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
